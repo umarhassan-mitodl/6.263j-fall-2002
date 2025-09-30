@@ -1,0 +1,52 @@
+{
+  "term": "Fall",
+  "year": "2002",
+  "level": [
+    "Graduate"
+  ],
+  "topics": [
+    [
+      "Engineering",
+      "Electrical Engineering",
+      "Telecommunications"
+    ],
+    [
+      "Engineering",
+      "Computer Science",
+      "Computer Networks"
+    ]
+  ],
+  "legacy_uid": "95b5f16a-d34d-dd2d-5d1d-8bae14fee688",
+  "instructors": {
+    "content": [
+      "86373a6c-9603-bcb5-5577-f535e38290c3",
+      "36f0e42b-295a-5fed-c6ef-50feab2d2eb5"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "f9043247-c5f2-9e16-c46a-707de10bc4c5",
+    "website": "6-263j-data-communication-networks-fall-2002"
+  },
+  "course_title": "Data Communication Networks",
+  "hide_download": true,
+  "course_description": "6.263J / 16.37J focuses on the fundamentals of data communication networks. One goal is to give some insight into the rationale of why networks are structured the way they are today and to understand the issues facing the designers of next-generation data networks. Much of the course focuses on network algorithms and their performance. Students are expected to have a strong mathematical background and an understanding of probability theory. Topics discussed include: layered network architecture, Link Layer protocols, high-speed packet switching, queueing theory, Local Area Networks, and Wide Area Networking issues, including routing and flow control.\n",
+  "department_numbers": [
+    "6",
+    "16"
+  ],
+  "extra_course_numbers": "16.37J",
+  "primary_course_number": "6.263J",
+  "course_image_thumbnail": {
+    "content": "d653dc98-6c4a-1e90-81c9-83af7c2bf410",
+    "website": "6-263j-data-communication-networks-fall-2002"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [
+    "Lecture Notes"
+  ],
+  "site_uid": "2b44cf0b-ee4d-4da2-bb96-37828912dbea",
+  "site_short_id": "6.263j-fall-2002",
+  "site_url_path": "courses/6-263j-data-communication-networks-fall-2002",
+  "title": "Course Metadata"
+}
