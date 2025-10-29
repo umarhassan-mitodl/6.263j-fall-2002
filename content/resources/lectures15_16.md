@@ -4,8 +4,6 @@ description: Local Area Networks
 file: /courses/6-263j-data-communication-networks-fall-2002/623c1e88221701c134811e228f8b7f11_Lectures15_16.pdf
 file_size: 268768
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

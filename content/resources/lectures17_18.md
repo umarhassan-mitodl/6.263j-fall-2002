@@ -4,8 +4,6 @@ description: Fast packet switching
 file: /courses/6-263j-data-communication-networks-fall-2002/a92179209dd4e7d5c2b981ca0cf6a8f3_Lectures17_18.pdf
 file_size: 233592
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

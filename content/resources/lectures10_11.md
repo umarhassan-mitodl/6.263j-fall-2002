@@ -4,8 +4,6 @@ description: 'Reservations Systems: M/G/1 queues with Priority'
 file: /courses/6-263j-data-communication-networks-fall-2002/7f088bd3a28400155989d6bc5e078adc_Lectures10_11.pdf
 file_size: 227293
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

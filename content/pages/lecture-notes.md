@@ -3,8 +3,6 @@ content_type: page
 description: This section provides the lecture notes used in the course. The occasional
   presence of blank slides in the lecture notes indicates that the professor filled
   in those slides during lecture.
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 ocw_type: CourseSection

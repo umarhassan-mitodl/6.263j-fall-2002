@@ -4,8 +4,6 @@ description: Introduction to Queueing Theory
 file: /courses/6-263j-data-communication-networks-fall-2002/8e7e4eb24a92a964c6185b607331ec13_Lectures5_6.pdf
 file_size: 426396
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

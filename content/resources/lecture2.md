@@ -4,8 +4,6 @@ description: 'The Data Link Layer: Framing and Error Detection'
 file: /courses/6-263j-data-communication-networks-fall-2002/8bb0a8c4211675c18f5df269507b8dc0_Lecture2.pdf
 file_size: 204178
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

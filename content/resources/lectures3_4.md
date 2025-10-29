@@ -4,8 +4,6 @@ description: 'The Data Link Layer: ARQ Protocols'
 file: /courses/6-263j-data-communication-networks-fall-2002/87b3195aca18f2e29b0bb819566f9558_Lectures3_4.pdf
 file_size: 306255
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
